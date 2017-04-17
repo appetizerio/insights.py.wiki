@@ -9,7 +9,7 @@
   * 问题**必须**以邮件形式方式发送到 theappetizerio@gmail.com，擅自在Github里新开issue的将不予理会，非诚勿扰
   * 确保已经阅读过[使用说明](https://testerhome.com/topics/8174)，笼统的使用问题一概不回答
   * 查看[已知问题](https://github.com/appetizerio/insight-client/issues)，找到类似问题的话说明问题已知，记下issue号码（例如#2)，并在邮件里提及
-  * 提供未插桩的APK文件，请不要加固，我们的团队不会以任何形式泄露提交的APK文件，如果有必要展示一些相关loig，会联系提交者，并进行匿名化处理
+  * 提供未插桩的APK文件，请不要加固，我们的团队不会以任何形式泄露提交的APK文件，如果有必要展示一些相关log，会联系提交者，并进行匿名化处理
   * 提供问题描述，好的例子是“应用插装后在4.4设备上闪退，logcat见附件”，不好的例子：“跑不起来”
   * 提供问题产生的具体设备型号，好的例子是“小米3 LTE版，Android 4.4（MIUI）未root”，不好的例子：“小米”
   * 使用的客户端版本，例如insight-client (Python），或者Appetizer 1.1.1，请确认使用最新版本的客户端
